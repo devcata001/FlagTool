@@ -1,0 +1,16 @@
+{
+  "name": "flag-tool",
+  "version": "1.0.0",
+  "description": "HTTP Header CTF Challenge Flag Solver",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "solve": "node index.js"
+  },
+  "keywords": ["ctf", "flags", "http", "challenge"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2"
+  }
+}
